@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ВолонтерЕГЭ — прототип</title>
+<meta name="description" content="Карта волонтёрских задач Москвы для школьников 10–11 классов и счётчик баллов к ЕГЭ.">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol@9.2.4/ol.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header class="top">
+    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span><span class="brand-name">ВолонтерЕГЭ</span></a>
+    <div id="userbox"></div>
+  </header>
+  <main id="view"></main>
+  <nav class="nav" id="nav" aria-label="Разделы"></nav>
+</div>
+<div id="modal-root"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="https://cdn.jsdelivr.net/npm/ol@9.2.4/dist/ol.js"></script>
+<script src="tasks.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
